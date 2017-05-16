@@ -121,6 +121,7 @@ The custom Mustache template is instantiated with data having the following stru
       * `field_full_type`: Full name of field type. <sup>[2](#full-long-name)</sup>
       * `field_long_type`: Long name of field type. <sup>[2](#full-long-name)</sup>
       * `field_default_value`: Default value of field, or an empty string. <sup>[3](#default-values)</sup>
+    * `message_has_fields`: `true` if the message has 1 or more fields defined.
     * `message_has_extensions`: `true` if message has any nested extensions.
     * `message_extensions`: Array of objects, each with the structure:
       * `extension_name`: Name of extension.
