@@ -169,8 +169,12 @@ The custom Mustache template is instantiated with data having the following stru
 * `scalar_value_types`: Array of objects, each with the structure: <sup>[4](#scalar-value-types)</sup>
   * `scalar_value_proto_type`: Google Protocol Buffers type name (e.g. "sfixed64").
   * `scalar_value_cpp_type`: C++ type name (e.g. "int64").
+  * `scalar_value_cs_type`: C# type name (e.g. "long").
+  * `scalar_value_go_type`: Go type name (e.g. "int64").
   * `scalar_value_java_type`: Java type name (e.g. "long").
+  * `scalar_value_php_type`: PHP type name (e.g. "integer/string").
   * `scalar_value_python_type`: Python type name (e.g. "int/long").
+  * `scalar_value_ruby_type`: Ruby type name (e.g. "Bignum").
   * `scalar_value_notes`: Notes about this scalar value type.
 
 <a name="descriptions"><sup>1</sup></a> Taken from the corresponding documentation comment. If the item is undocumented, the description is an empty string.
