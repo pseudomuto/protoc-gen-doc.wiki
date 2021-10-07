@@ -98,7 +98,7 @@ File: Pet.proto
 
 in the current working directory.
 
-See [examples/templates](https://github.com/estan/protoc-gen-doc/tree/master/examples/templates) for some user-contributed example templates, or have a look at the built-in templates in [templates](https://github.com/estan/protoc-gen-doc/tree/master/templates) for even bigger examples.
+See [examples/templates](https://github.com/estan/protoc-gen-doc/tree/master/examples/templates) for some user-contributed example templates, or have a look at the built-in templates in [resources](https://github.com/estan/protoc-gen-doc/tree/master/resources) for even bigger examples.
 
 ## Template Input Data Format
 
