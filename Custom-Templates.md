@@ -8,37 +8,26 @@ The tool supports fully custom output formats through user-provided [Mustache](h
 
 Generating documentation from
 
-<table>
-  <tr><td><b>Person.proto</b></td><td><b>Pet.proto</b></td></tr>
-  <tr>
-    <td valign="top">
+<table><tr><td><b>Person.proto</b></td><td><b>Pet.proto</b></td></tr><tr><td valign="top">
 <pre lang="protobuf">
 /// Describes a person.
 message Person {
   /// Name of person.
   required string name = 1;
-
   /// Age of person.
   required int32 age = 2;
 }
-</pre>
-    </td>
-    <td valign="top">
+</pre></td><td valign="top">
 <pre lang="protobuf">
 import "Person.proto";
-
 /// Describes a pet.
 message Pet {
-    /// Type of animal.
-    required string animal = 1;
-
-    /// Owner of the pet.
-    optional Person owner = 2;
+  /// Type of animal.
+  required string animal = 1;
+  /// Owner of the pet.
+  optional Person owner = 2;
 }
-</pre>
-    </td>
-  </tr>
-</table>
+</pre></td></tr></table>
 
 using the custom Mustache template
 
